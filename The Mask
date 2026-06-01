@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>پنل شخصی من</title>
+    <style>
+        :root { --main-color: #6c5ce7; --bg-color: #f0f2f5; }
+        body { font-family: sans-serif; background: var(--bg-color); margin: 0; padding: 20px; text-align: center; }
+        .card { background: white; border-radius: 15px; padding: 20px; max-width: 500px; margin: auto; shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .folder { background: #ffeaa7; padding: 15px; border-radius: 10px; margin: 10px 0; cursor: pointer; display: block; text-decoration: none; color: #333; font-weight: bold; border-right: 5px solid #fdcb6e; }
+        .file-link { background: #a29bfe; color: white; padding: 10px; border-radius: 8px; display: block; margin: 5px 0; text-decoration: none; }
+        h1 { color: var(--main-color); }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>🌐 وب‌سایت شخصی</h1>
+        <p>به فضای ابری من خوش آمدید</p>
+        <hr>
+
+        <!-- بخش پوشه‌ها -->
+        <div id="folders">
+            <a href="photos.html" class="folder">📁 پوشه عکس‌ها</a>
+            <a href="videos.html" class="folder">📁 پوشه ویدیوها</a>
+            <a href="#" class="folder">📁 فایل‌های درسی</a>
+        </div>
+    </div>
+
+</body>
+</html>
